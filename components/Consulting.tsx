@@ -125,7 +125,7 @@ export default function Consulting() {
           href="/backlog"
           className="block mt-8 rounded-xl bg-white p-5 hover:bg-zinc-100 transition-colors"
         >
-          <p className="text-xs text-gray-500 uppercase tracking-widest mb-2">Start here · one week · $5,000</p>
+          <p className="text-xs text-gray-500 uppercase tracking-widest mb-2">Start here · one week</p>
           <h3 className="text-[17px] font-medium text-gray-900 leading-snug mb-2">Real results in your repo by Friday</h3>
           <p className="text-sm text-gray-600 leading-relaxed">
             We sort your backlog together, whatever state it&apos;s in, and I work through the top of it. You get tested

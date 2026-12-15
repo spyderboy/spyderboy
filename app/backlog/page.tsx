@@ -6,12 +6,12 @@ import Term from '@/components/Term';
 import NextStep from '@/components/NextStep';
 import { SITE } from '@/lib/constants';
 
-// The entry offer: one week, $5,000, framed as a demonstration — real backlog items done in the client's own code.
+// The entry offer: one week, framed as a demonstration — real backlog items done in the client's own code.
 // Linked from the home page's Consulting section; the page to send people to from outreach and posts.
 
 const title = `Real results in your repo by Friday — ${SITE.name}`;
 const description =
-  'What can $5,000 get you? One week: we sort your backlog together, I work through the top of it, and you get tested code in your own repo by Friday.';
+  'Give me one week: we sort your backlog together, I work through the top of it, and you get tested code in your own repo by Friday.';
 
 export const metadata: Metadata = {
   title,
@@ -57,7 +57,7 @@ export default function BacklogPage() {
       <Nav />
 
       <section className="pt-10 pb-10">
-        <p className="text-xs text-gray-500 uppercase tracking-widest mb-6">What can $5,000 get you?</p>
+        <p className="text-xs text-gray-500 uppercase tracking-widest mb-6">One week. Your backlog.</p>
         <h1 className="text-3xl md:text-4xl font-medium tracking-tight text-gray-900 mb-4">
           Real results in your repo by Friday.
         </h1>
@@ -138,9 +138,9 @@ export default function BacklogPage() {
       </section>
 
       <section className="border-t border-gray-100 py-10">
-        <p className="text-2xl font-medium tracking-tight text-gray-900">One week. $5,000.</p>
+        <p className="text-2xl font-medium tracking-tight text-gray-900">One week. A fixed price.</p>
         <p className="text-sm text-gray-600 mt-2">
-          Half to start, half on delivery. The week starts once I have your code or your user stories.
+          The price is agreed before we start. Half to start, half on delivery. The week starts once I have your code or your user stories.
         </p>
       </section>
 
