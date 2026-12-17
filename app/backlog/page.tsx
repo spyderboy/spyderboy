@@ -68,8 +68,8 @@ export default function BacklogPage() {
             them done.
           </p>
           <p>
-            I do both: I decide what’s worth building, and I run a development system that builds it while I keep
-            deciding.
+            I do both: I test and harden the Why of what we are building, and I run a development system that builds
+            it in record time, with my experienced oversight.
           </p>
         </div>
         <a
