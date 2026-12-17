@@ -71,6 +71,11 @@ export default function BacklogPage() {
             I do both: I test and harden the Why of what we are building, and I run a development system that builds
             it in record time, with my experienced oversight.
           </p>
+          <p>
+            As an experienced <Term id="technical-product-manager">Technical Product Manager</Term>, I can help refine{' '}
+            <Term id="user-story">stories</Term> to make them tighter and clearly aligned with the expected value
+            proposition.
+          </p>
         </div>
         <a
           href="#next-step"
